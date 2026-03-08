@@ -1,0 +1,8 @@
+#theme-icon {
+        transition: transform 0.5s ease, opacity 0.3s ease;
+        display: inline-block;
+    }
+    
+.rotating {
+    transform: rotate(360deg);
+}
